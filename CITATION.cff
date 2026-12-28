@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this draft using the following authors."
+title: "Rural Credit Scoring in R"
+version: "0.1.0"
+type: software
+authors:
+  - family-names: "Olet"
+    given-names: "Stephen Charles"
+  - family-names: "Elimu"
+    given-names: "Emmanuel"
+  - family-names: "Bommerez"
+    given-names: "Marjolein"
